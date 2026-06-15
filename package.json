@@ -1,0 +1,44 @@
+{
+  "name": "zama-fhe-dapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FHEVM v0.11 confidential counter template: Solidity contract, React + Next.js frontends (SDK /web), Node CLI (SDK /node), and a backend relayer proxy for mainnet.",
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=9.0.0"
+  },
+  "workspaces": [
+    "contracts",
+    "frontend-react",
+    "frontend-next"
+  ],
+  "overrides": {
+    "@zama-fhe/relayer-sdk": "0.4.1"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "clean": "npm run clean --workspace=contracts",
+    "compile": "npm run compile --workspace=contracts",
+    "test": "npm run test --workspace=contracts",
+    "coverage": "npm run coverage --workspace=contracts",
+    "balance": "npm run balance --workspace=contracts",
+    "deploy:local": "npm run deploy:local --workspace=contracts",
+    "deploy:sepolia": "npm run deploy:sepolia --workspace=contracts",
+    "deploy:mainnet": "npm run deploy:mainnet --workspace=contracts",
+    "deploy-b:localhost": "npm run deploy-b:localhost --workspace=contracts",
+    "deploy-b:sepolia": "npm run deploy-b:sepolia --workspace=contracts",
+    "deploy-b:mainnet": "npm run deploy-b:mainnet --workspace=contracts",
+    "web": "node scripts/web.mjs dev",
+    "web:react": "node scripts/web.mjs dev --react",
+    "web:next": "node scripts/web.mjs dev --next",
+    "build": "node scripts/web.mjs build",
+    "build:react": "node scripts/web.mjs build --react",
+    "build:next": "node scripts/web.mjs build --next",
+    "node:init": "node scripts/run-node.mjs initialize",
+    "node:encrypt": "node scripts/run-node.mjs encrypt-and-add",
+    "node:user-decrypt": "node scripts/run-node.mjs user-decrypt",
+    "node:public-decrypt": "node scripts/run-node.mjs public-decrypt",
+    "proxy": "npm --prefix proxy start",
+    "proxy:dev": "npm --prefix proxy run dev"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "fhe-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "clean": "npx hardhat clean",
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "coverage": "npx hardhat coverage",
+    "balance": "npx hardhat run scripts/check-balance.ts --network sepolia",
+    "balance:mainnet": "npx hardhat run scripts/check-balance.ts --network mainnet",
+    "deploy:local": "npx hardhat run scripts/deploy.ts --network hardhat",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.ts --network sepolia",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.ts --network mainnet",
+    "deploy-b:localhost": "npx hardhat deploy --network localhost",
+    "deploy-b:sepolia": "npx hardhat deploy --network sepolia",
+    "deploy-b:mainnet": "npx hardhat deploy --network mainnet",
+    "verify": "npx hardhat verify --network sepolia",
+    "verify:mainnet": "npx hardhat verify --network mainnet"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.11.1",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "^0.4.2",
+    "@fhevm/mock-utils": "^0.4.2",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.1.3",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@typechain/ethers-v6": "^0.5.0",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.12.2",
+    "@zama-fhe/relayer-sdk": "0.4.1",
+    "chai": "^4.5.0",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.28.6",
+    "hardhat-deploy": "^0.11.45",
+    "hardhat-gas-reporter": "^2.0.0",
+    "solidity-coverage": "^0.8.0",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.0.0",
+    "typescript": "^5.9.3"
+  }
+}

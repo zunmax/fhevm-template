@@ -1,0 +1,23 @@
+{
+  "name": "fhe-scripts-node",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node-side FHEVM interaction examples: encrypt inputs, user-decrypt, public-decrypt via @zama-fhe/relayer-sdk/node",
+  "scripts": {
+    "initialize": "tsx src/initialize.ts",
+    "encrypt-and-add": "tsx src/encrypt-and-add.ts",
+    "user-decrypt": "tsx src/user-decrypt.ts",
+    "public-decrypt": "tsx src/public-decrypt.ts"
+  },
+  "dependencies": {
+    "@zama-fhe/relayer-sdk": "0.4.1",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0"
+  }
+}
